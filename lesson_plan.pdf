@@ -1,0 +1,25 @@
+%PDF-1.4
+% Lesson plan placeholder for Mood2Emoji
+
+1) Title: Mood2Emoji — Kid-Safe Text Mood Detector
+2) Age group: 12-16
+3) Duration: 60 minutes
+
+Timing:
+- 10m: Intro to feelings & text
+- 10m: Demo the app and try examples
+- 20m: Code walkthrough (explain input, sentiment, output, safety)
+- 15m: Hands-on changes (tweak bad words, thresholds)
+- 5m: Discussion & wrap-up
+
+Learning objectives:
+- Understand what sentiment polarity means
+- See how simple rules + small libraries can detect mood
+- Learn importance of safety and ethical constraints
+
+Materials:
+- Computer with Python 3.9+
+- Project files (app.py, requirements.txt)
+
+Notes:
+- Remind students that the app is NOT a counselor. If students express real distress, follow school policy.
